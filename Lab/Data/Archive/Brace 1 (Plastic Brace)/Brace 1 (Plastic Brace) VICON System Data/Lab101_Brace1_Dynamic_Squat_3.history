@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Trial name="Lab101_Brace1_Dynamic_Squat_3" notes="">
+
+  <Parameters>
+    <Param header="0" name="Capture Date" value="2025-Jan-20 09:44:44"/>
+    <Param header="0" name="x2d" value="Lab101_Brace1_Dynamic_Squat_3.x2d"/>
+    <Param header="0" name="x1d" value="Lab101_Brace1_Dynamic_Squat_3.x1d"/>
+  </Parameters>
+
+</Trial>
